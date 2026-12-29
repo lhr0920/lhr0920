@@ -50,7 +50,7 @@ I'm studying backend and frontend development, and I'm eager to learn app develo
 
 ### [다독다독](https://github.com/2026dadok)
 
-AI 독서 인터뷰와 감상문 생성으로 독서 습관을 만들어 가는 서비스입니다. (팀 프로젝트 · 프론트엔드 전반 담당)<br>
+서고 및 AI 독서 감상문 작성으로 독서 습관을 만들어 가는 서비스입니다. (팀 프로젝트 · 프론트엔드 전반 담당)<br>
 A reading habit service with AI-powered book interviews and review writing. (Team project · Built the entire frontend)
 
 ### [LIT](https://github.com/Team-LLKJ)
